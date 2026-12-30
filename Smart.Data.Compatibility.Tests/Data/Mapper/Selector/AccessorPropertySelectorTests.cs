@@ -8,7 +8,7 @@ public sealed class AccessorPropertySelectorTests
     [InlineData("UserId", nameof(Entity.UserId))]
     [InlineData("USERID", nameof(Entity.UserId))]
     [InlineData("user_id", nameof(Entity.UserId))]
-    [InlineData("user_name", nameof(Entity.USERNAME))]
+    [InlineData("user_name", nameof(Entity.Username))]
     [InlineData("CODE_VALUE", nameof(Entity.Code))]
     [InlineData("code_value", nameof(Entity.Code))]
     [InlineData("Order", nameof(Entity.OrderValue))]
@@ -36,7 +36,7 @@ public sealed class AccessorPropertySelectorTests
     {
         public int UserId { get; set; }
 
-        public string? USERNAME { get; set; }
+        public string? Username { get; set; }
 
         [Name("CODE_VALUE")]
         public string? Code { get; set; }
