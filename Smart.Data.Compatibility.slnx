@@ -11,5 +11,6 @@
     <File Path="README.md" />
     <File Path="Smart.Data.Compatibility.sln.DotSettings" />
   </Folder>
+  <Project Path="Smart.Data.Compatibility.Tests/Smart.Data.Compatibility.Tests.csproj" />
   <Project Path="Smart.Data.Compatibility/Smart.Data.Compatibility.csproj" />
 </Solution>

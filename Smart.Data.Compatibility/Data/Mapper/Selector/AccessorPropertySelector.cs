@@ -23,6 +23,11 @@ public sealed class AccessorPropertySelector : IPropertySelector
 
         foreach (var pi in properties)
         {
+            if (pi.GetCustomAttribute<IgnoreAttribute>() is not null)
+            {
+                continue;
+            }
+
             var propertyName = pi.GetCustomAttribute<NameAttribute>()?.Name ?? pi.Name;
             if (String.Equals(propertyName, name, StringComparison.Ordinal))
             {
